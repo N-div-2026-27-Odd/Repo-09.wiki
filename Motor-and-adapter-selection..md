@@ -187,15 +187,13 @@ I = \frac{36}{12} = 3\ \text{A}
 
 The motor's nominal current in this example is 3 A.
 
-The power supply must also account for startup or stall current, other connected components, and the requirements of the motor driver. The actual current must be obtained from the motor datasheet or measured under the intended operating conditions.
+The power supply must also account for startup or stall current, other connected components, and the requirements of the motor driver. The actual current must be obtained from the motor data sheet or measured under the intended operating conditions.
 
 ### 9.3.4 Adapter Power Rating
 
 The minimum nominal output power is calculated as:
 
-\[
-P_{\text{supply}} = V_{\text{supply}} \times I_{\text{required}}
-\]
+P{supply}} = V{supply} \times I{required}}
 
 The selected supply should provide sufficient continuous current and appropriate transient capacity for the system. A supply should not be selected solely from the motor's nominal running current if its startup or stall current is significantly higher.
 
