@@ -267,8 +267,6 @@ The proposed power arrangement for a DC motor-driven design is shown below.
        CONNECTED TO THE CONTROL SYSTEM
 ```
 
-The diagram illustrates the functional arrangement only. The actual wiring diagram must be prepared according to the selected motor driver, controller, switches, and power supply.
-
 An emergency-stop arrangement and suitable electrical protection must be incorporated where required by the design.
 
 ---
@@ -290,4 +288,4 @@ An emergency-stop arrangement and suitable electrical protection must be incorpo
 
 Motor and adapter selection are essential for reliable operation of the Wall Painting Machine. The motor must provide sufficient torque or thrust to move the painting assembly at the required speed, while the adapter must supply the correct voltage and adequate current to the electrical system.
 
-The final selection must be based on the actual moving load, drive mechanism, operating speed, motor datasheet, driver ratings, and electrical protection requirements. These checks help ensure reliable movement, efficient energy use, and safe operation of the prototype.
+The final selection must be based on the actual moving load, drive mechanism, operating speed, motor data sheet, driver ratings, and electrical protection requirements. These checks help ensure reliable movement, efficient energy use, and safe operation of the prototype.
