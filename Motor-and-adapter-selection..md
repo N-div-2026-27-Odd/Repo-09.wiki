@@ -85,9 +85,7 @@ The drive force must account for the load, friction, and transmission efficiency
 
 Assume the moving assembly has a mass of 3 kg.
 
-\[
-F_g = 3 \times 9.81 = 29.43\ \text{N}
-\]
+F_g = 3 \times 9.81 = 29.43 {N}
 
 For an ideal direct lifting mechanism, the upward force must exceed 29.43 N, plus friction and other losses.
 
@@ -105,7 +103,7 @@ Where:
 
 - \(P\) = mechanical power in watts
 - \(F\) = required force in newtons
-- \(v\) = linear speed in metres per second
+- \(v\) = linear speed in meters per second
 
 For rotational motion:
 
@@ -181,9 +179,7 @@ Where:
 
 Assume the motor has a nominal voltage of 12 V and a rated electrical input power of 36 W.
 
-\[
-I = \frac{36}{12} = 3\ \text{A}
-\]
+I = \frac{36}{12} = 3 {A}
 
 The motor's nominal current in this example is 3 A.
 
